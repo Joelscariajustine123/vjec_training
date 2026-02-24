@@ -1,0 +1,65 @@
+body {
+    background: linear-gradient(145deg, #f6ff00, #06ff34);
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.home-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: black;
+}
+.home-container h1:hover{
+    background: linear-gradient(145deg, #0e06ff, #06ff34);
+}
+
+.login-container,
+.register-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: black;
+}
+.login-container form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: black;
+}
+.login-container form input{
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+.login-container form input:hover{
+    background: linear-gradient(145deg, #0e06ff, #06ff34);
+}
+
+.register-container form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: black;
+}
+.register-container form input{
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+.register-container form input:hover{
+    background: linear-gradient(145deg, #0e06ff, #06ff34);
+}

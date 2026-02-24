@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VJEC Training</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="{{ url_for('static', filename='assets/logo.png') }}" alt="">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="{{ url_for('login') }}">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h1>Welcome to VJEC Training</h1>
+            <p>Learn with us and achieve your goals</p>
+            <p>This is a dashboard page for logged in users only</p>
+            <!-- from this make each container for every p tag and make it in a single row and make css for it -->
+            <div class="container">
+                <div class="item">
+                    <p>You can see your courses here</p>
+                </div>
+                <div class="item">
+                    <p>You can see your profile here</p>
+                </div>
+                <div class="item">
+                    <p>You can see your achievements here</p>
+                </div>
+                <div class="item">
+                    <p>You can see your certificates here</p>
+                </div>
+                <div class="item">
+                    <p>You can see your certificates here</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Copyright &copy; 2026 VJEC Training</p>
+    </footer>
+</body>
+</html>

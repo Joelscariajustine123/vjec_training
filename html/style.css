@@ -1,0 +1,107 @@
+body{
+    background-color: #00ff6e;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+}
+
+.logo img {
+    width: 100px;
+    height: 70px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+}
+
+main {
+    padding: 20px;
+}
+
+/* I want vertical center alignment */
+section {
+    margin: 20px 0;
+    justify-items: center;
+    align-items: center;
+    text-align: center;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    padding: 10px;
+    background-color: #f5f5f5;
+    text-align: center;
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4f4f4f;
+    cursor: pointer;
+}
+button a{
+    text-decoration: none;
+    color: #fff;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+}
+form label{
+    margin: 10px;
+}
+form input{
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid #26fe00;
+    border-radius: 5px;
+
+}
+input:focus{
+    outline: none;
+    border-color: #0800fe;
+}
+input:hover{
+    outline: none;
+    border-color: #fa00fe;
+}
+#login{
+    background-color: #0800fe;
+    color: white;
+}
+#register{
+    background-color: #0015fe;
+    color: white;
+}
